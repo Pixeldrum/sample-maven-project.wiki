@@ -14,3 +14,4 @@ key points in the POM
             <scope>test</scope>
 
 "Expand the project to view the directory structure and files within"
+![](https://i.imgur.com/2a4uHdD.png)
