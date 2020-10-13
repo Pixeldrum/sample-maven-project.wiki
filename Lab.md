@@ -1,5 +1,5 @@
 key points in the POM
-These are the key sections I have identified. Curiously enough, I did not see any package
+These are the key sections I have identified. Curiously enough, I did not see any packaging attribute in the xml file
 
 
 project xmlns="http://maven.apache.org/POM/4.0.0"
