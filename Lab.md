@@ -10,7 +10,7 @@ modelVersion>4.0.0</modelVersion
 	version>0.0.1-SNAPSHOT</version
    groupId>org.junit.jupiter</groupId
             artifactId>junit-jupiter</artifactId
-            version>5.6.0</version
+          
        
 
 "Expand the project to view the directory structure and files within"
