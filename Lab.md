@@ -21,6 +21,8 @@ It's very formatted and there's a lot of folders for the maven project standard 
 
 
 After running Maven clean, I got this output:
+
+
 [INFO] Scanning for projects...
 [INFO] 
 [INFO] -----------------------< edu.studio:maven-demo >------------------------
