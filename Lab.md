@@ -38,4 +38,4 @@ After running Maven clean, I got this output:
 [INFO] Finished at: 2020-10-15T14:51:52-04:00
 [INFO] ------------------------------------------------------------------------
 
-It seems that the takeaway of this clean operation was to the line "Deleting E:\downloads\software studio git\sample-maven-project\target." This file was deleted to clean up old compilations
+It seems that the takeaway of this clean operation was to the line "Deleting E:\downloads\software studio git\sample-maven-project\target." This file was deleted to clean up unnecessary files in the target directory.
